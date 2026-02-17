@@ -1,0 +1,13 @@
+{
+  "version": "5",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1771340945718,
+      "tag": "0000_large_sasquatch",
+      "breakpoints": true
+    }
+  ]
+}
